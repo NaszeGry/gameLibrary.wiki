@@ -9,8 +9,8 @@
 * **sf::Vector2f avgV2f(sf::Vector2f first, sf::Vector2f second)** - returns average of two vectors
 * **sf::Color avgColor(sf::Color a, sf::Color b)** - returns average of two colors
 * **void move(sf::Vector2f& a, sf::Vector2f b)** - adds second vector to first vector
-* **class Clock**
-Clock() - constructor
-~Clock() - destructor
-void Update() - updates clock
-float deltaTime - time between two updates
+* **class Clock**  
+Clock() - constructor  
+~Clock() - destructor  
+void Update() - updates clock  
+float deltaTime - time between two updates  
