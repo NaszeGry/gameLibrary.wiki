@@ -1,1 +1,1 @@
-newSeed() - generates random seed (for <random> library)
+newSeed() - generates random seed (for `<random>` library)
