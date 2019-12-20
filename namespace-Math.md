@@ -8,6 +8,7 @@
 * **sf::Vector2f v2fZero()** - returns vector (0.f,0.f)
 * **sf::Vector2f avgV2f(sf::Vector2f first, sf::Vector2f second)** - returns average of two vectors
 * **sf::Color avgColor(sf::Color a, sf::Color b)** - returns average of two colors
+* **sf::Color hexToRGB(std::string hex)** - converts hex color for example "FF0000" and converts it to (255,0,0)
 * **class Clock**  
 Clock() - constructor  
 ~Clock() - destructor  
